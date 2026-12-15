@@ -8,8 +8,7 @@ workspace:
     hylograph-graph: "0.3.2"
     # Until glassbox is on the registry: the sibling checkout. Afterwards this
     # line becomes `glassbox: "0.1.0"` (the package set does not carry it yet).
-    glassbox:
-      path: ../purescript-glassbox
+    glassbox: "0.1.0"
 
 package:
   name: glassbox-draw

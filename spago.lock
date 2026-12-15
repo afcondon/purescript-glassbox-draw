@@ -690,9 +690,7 @@
       }
     },
     "extra_packages": {
-      "glassbox": {
-        "path": "../purescript-glassbox"
-      },
+      "glassbox": "0.1.0",
       "hylograph-graph": "0.3.2",
       "hylograph-layout": "0.7.0"
     }
@@ -1023,8 +1021,9 @@
       ]
     },
     "glassbox": {
-      "type": "local",
-      "path": "../purescript-glassbox",
+      "type": "registry",
+      "version": "0.1.0",
+      "integrity": "sha256-RuCSXzDJqcDNHDhz73aS4qnYa6ZawFFdt3GG/ulTmtI=",
       "dependencies": [
         "argonaut-core",
         "arrays",
